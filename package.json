@@ -16,7 +16,7 @@
     "kysely": "0.29.9",
     "svelte": "5.59.2",
     "@trpc/server": "11.32.2",
-    "@sveltejs/kit": "3.4.1",
+    "@sveltejs/kit": "3.5.0",
     "zod": "4.6.7",
     "@trpc/client": "11.32.2",
     "@planetscale/database": "2.0.0",
