@@ -72,10 +72,10 @@ devDependencies:
     version: 3.24.1(eslint@10.16.0)(svelte@5.59.2)
   kysely-codegen:
     specifier: 0.20.0
-    version: 0.20.0(kysely@0.29.9)(mysql2@3.24.6)(typescript@7.0.2)
+    version: 0.20.0(kysely@0.29.9)(mysql2@3.26.1)(typescript@7.0.2)
   mysql2:
-    specifier: 3.24.6
-    version: 3.24.6(@types/node@25.3.0)
+    specifier: 3.26.1
+    version: 3.26.1(@types/node@25.3.0)
   postcss:
     specifier: 8.5.34
     version: 8.5.34
@@ -2954,7 +2954,7 @@ packages:
     resolution: {integrity: sha512-JCDrsP4Z1Sb9JwG0aJ8Eo2r7k4Ou5MwmThS/6lcIe1ICyb7UBJKGRIUUdqc2ASdE/42lgz6zFUnzAIhtXnBVrQ==}
     dev: true
 
-  /kysely-codegen@0.20.0(kysely@0.29.9)(mysql2@3.24.6)(typescript@7.0.2):
+  /kysely-codegen@0.20.0(kysely@0.29.9)(mysql2@3.26.1)(typescript@7.0.2):
     resolution: {integrity: sha512-LSi2KBG7uDmNCZ+XurLSA9LH7XFyyoQ6xb5DLJSInPTSYLVApjOP2KwO8mSaREWTtoX+C2AG2GTlYR0DLjTbcA==}
     engines: {node: '>=20.0.0'}
     hasBin: true
@@ -2997,7 +2997,7 @@ packages:
       kysely: 0.29.9
       micromatch: 4.0.8
       minimist: 1.2.8
-      mysql2: 3.24.6(@types/node@25.3.0)
+      mysql2: 3.26.1(@types/node@25.3.0)
       pluralize: 8.0.0
       zod: 4.6.7
     transitivePeerDependencies:
@@ -3170,6 +3170,11 @@ packages:
     engines: {bun: '>=1.0.0', deno: '>=1.30.0', node: '>=8.0.0'}
     dev: true
 
+  /lru.min@1.1.5:
+    resolution: {integrity: sha512-5J9ysMYUpYIg9RF2vJpy9SinEmSviFSe0GyPpCQ4L5QSkLAgeLXlTAOu2ZwWUU5m+0SBl6gUU1R1ZQB3aKypfA==}
+    engines: {bun: '>=1.0.0', deno: '>=1.30.0', node: '>=8.0.0'}
+    dev: true
+
   /magic-string@0.30.17:
     resolution: {integrity: sha512-sNPKHvyjVf7gyjwS4xGTaW/mCnF8wnjtifKBEhxfZ7E/S8tQ0rssrwGNn6q8JH/ohItJfSQp9mBtQYuTlH5QnA==}
     dependencies:
@@ -3271,8 +3276,8 @@ packages:
       sql-escaper: 1.5.1
     dev: true
 
-  /mysql2@3.24.6(@types/node@25.3.0):
-    resolution: {integrity: sha512-enu73KhbAua2L3dIxjc6qg6ZJ7H3pt1BImZASWNWY5xSsmJ1ZuUPULTDGXgmJbI61vb+nJAG19IZclIq19UidQ==}
+  /mysql2@3.26.1(@types/node@25.3.0):
+    resolution: {integrity: sha512-oaKGziozCVXn3/UQyGIvtSqdWyjbPx04+7/p9QAWOmPkUVSirQpzYaiT6stQys2dOeakrHvM4q46YUXpmUkt8w==}
     engines: {node: '>= 8.0'}
     peerDependencies:
       '@types/node': '>= 8'
@@ -3282,9 +3287,8 @@ packages:
       generate-function: 2.3.1
       iconv-lite: 0.7.3
       long: 5.3.2
-      lru.min: 1.1.4
-      named-placeholders: 1.1.6
-      sql-escaper: 1.5.1
+      lru.min: 1.1.5
+      sql-escaper: 1.10.3
     dev: true
 
   /named-placeholders@1.1.6:
@@ -3827,6 +3831,11 @@ packages:
   /source-map-js@1.2.4:
     resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
     engines: {node: '>=6.0.0'}
+
+  /sql-escaper@1.10.3:
+    resolution: {integrity: sha512-X0fuDP95fXheQgq5AH0QwMQi8gQzcxioWIYft3SJLvJaCdSNAHkHQ6pPEKYQc/F6BnJpz+ybPYMNBSFEM7V7sw==}
+    engines: {bun: '>=1.0.0', deno: '>=2.0.0', node: '>=12.0.0'}
+    dev: true
 
   /sql-escaper@1.5.1:
     resolution: {integrity: sha512-4toX5E1fQbBrpfXidaHnF0669nkAdETeIPTs2SUjxxD7RRIs9ICG4gtpmfc68JCEKehsdwLFqBu9VlQqZ1P1gg==}
