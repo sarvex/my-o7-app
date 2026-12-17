@@ -44,8 +44,8 @@ dependencies:
 
 devDependencies:
   '@cloudflare/workers-types':
-    specifier: 5.20261214.1
-    version: 5.20261214.1
+    specifier: 5.20261216.1
+    version: 5.20261216.1
   '@sveltejs/adapter-cloudflare':
     specifier: 10.0.1
     version: 10.0.1(@sveltejs/kit@3.5.3)(@types/node@25.3.0)(vite@8.4.4)
@@ -274,8 +274,8 @@ packages:
     resolution: {integrity: sha512-VTDKl/dJDuNCBNEu95D1CPEV+y69Ak3lFw2xdgVyv29zHjGPYJrPbVN0fKqtPx6rUUjOhWVcOOZhN9ieixLq3Q==}
     dev: true
 
-  /@cloudflare/workers-types@5.20261214.1:
-    resolution: {integrity: sha512-31ZwUWHenjsDI5VVOqv3BGbgHbxw6GKOLrE9udoIhUAIOFbC9dbnt+zFc+nqtDGWd7hDV8xGu0ZJTCc05GEpSA==}
+  /@cloudflare/workers-types@5.20261216.1:
+    resolution: {integrity: sha512-/mL94z0tfDmCqzcRegW8hJ/O8R8qMXXcTISmmmbWWVg7+t3m9O7s4h9o+NeIES5ZQH1i7C/rx6jg4Z4W5AgATw==}
     dev: true
 
   /@cloudflare/workers-utils@0.63.0:
