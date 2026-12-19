@@ -15,11 +15,11 @@ dependencies:
     specifier: 6.4.12
     version: 6.4.12(svelte@5.61.1)
   '@trpc/client':
-    specifier: 11.36.15
-    version: 11.36.15(@trpc/server@11.36.15)(typescript@7.1.2)
+    specifier: 11.37.2
+    version: 11.37.2(@trpc/server@11.37.2)(typescript@7.1.2)
   '@trpc/server':
-    specifier: 11.36.15
-    version: 11.36.15(typescript@7.1.2)
+    specifier: 11.37.2
+    version: 11.37.2(typescript@7.1.2)
   devalue:
     specifier: 6.0.4
     version: 6.0.4
@@ -37,7 +37,7 @@ dependencies:
     version: 5.61.1
   trpc-svelte-query:
     specifier: 3.0.3
-    version: 3.0.3(@sveltejs/kit@3.5.3)(@tanstack/svelte-query@6.4.12)(@trpc/client@11.36.15)(@trpc/server@11.36.15)(svelte@5.61.1)
+    version: 3.0.3(@sveltejs/kit@3.5.3)(@tanstack/svelte-query@6.4.12)(@trpc/client@11.37.2)(@trpc/server@11.37.2)(svelte@5.61.1)
   zod:
     specifier: 4.6.7
     version: 4.6.7
@@ -1456,18 +1456,18 @@ packages:
       svelte: 5.61.1
     dev: false
 
-  /@trpc/client@11.36.15(@trpc/server@11.36.15)(typescript@7.1.2):
-    resolution: {integrity: sha512-2vtexava9PsC7GM/G7QXjDeSFnOxTD+tzJ6oSPw96TKyoyatO6mkvRsvNkVWCvQwuTZt03CZUY1eDaokTga33A==}
+  /@trpc/client@11.37.2(@trpc/server@11.37.2)(typescript@7.1.2):
+    resolution: {integrity: sha512-OjypqhC9UFWAKAkZ0uLHNlnNti7bsClL0rJJb6YAz6igwLY1hWFhCxA81Cf/YIpLjy7L1MlpuwtW164UDxhrnA==}
     peerDependencies:
-      '@trpc/server': 11.36.15
+      '@trpc/server': 11.37.2
       typescript: '>=5.7.2'
     dependencies:
-      '@trpc/server': 11.36.15(typescript@7.1.2)
+      '@trpc/server': 11.37.2(typescript@7.1.2)
       typescript: 7.1.2
     dev: false
 
-  /@trpc/server@11.36.15(typescript@7.1.2):
-    resolution: {integrity: sha512-DVkajQXJurSAmRZvMHje2FdHR31y90S9agENaDf3LTJDvQR5l9c2wVn/66mL/VTUnmWzw8yVVi93cyPr87q9rA==}
+  /@trpc/server@11.37.2(typescript@7.1.2):
+    resolution: {integrity: sha512-JiDQhI5lFWBf2x0uBEVFrKCLaaBGMSCBgM92SCOWH11SHcfw57Uh8GUpV9veYQ7r7y17lrIxOachtxE3kPZt5A==}
     peerDependencies:
       '@types/aws-lambda': '*'
       '@types/express': '*'
@@ -4224,7 +4224,7 @@ packages:
     resolution: {integrity: sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw==}
     dev: true
 
-  /trpc-svelte-query@3.0.3(@sveltejs/kit@3.5.3)(@tanstack/svelte-query@6.4.12)(@trpc/client@11.36.15)(@trpc/server@11.36.15)(svelte@5.61.1):
+  /trpc-svelte-query@3.0.3(@sveltejs/kit@3.5.3)(@tanstack/svelte-query@6.4.12)(@trpc/client@11.37.2)(@trpc/server@11.37.2)(svelte@5.61.1):
     resolution: {integrity: sha512-A6qu1f58LMi7wqn+bb0DVuE6qAKhMBgquvpG3kFa88rkFeh6dYdexXZcRsoiKqeX+yJnbxrhb/tzI0xVyn9dUg==}
     peerDependencies:
       '@sveltejs/kit': '>=2.20.0 <3'
@@ -4235,8 +4235,8 @@ packages:
     dependencies:
       '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.1)(svelte@5.61.1)(typescript@7.1.2)(vite@8.4.4)
       '@tanstack/svelte-query': 6.4.12(svelte@5.61.1)
-      '@trpc/client': 11.36.15(@trpc/server@11.36.15)(typescript@7.1.2)
-      '@trpc/server': 11.36.15(typescript@7.1.2)
+      '@trpc/client': 11.37.2(@trpc/server@11.37.2)(typescript@7.1.2)
+      '@trpc/server': 11.37.2(typescript@7.1.2)
       svelte: 5.61.1
     dev: false
 
