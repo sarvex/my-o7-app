@@ -9,8 +9,8 @@ dependencies:
     specifier: 2.0.0
     version: 2.0.0
   '@sveltejs/kit':
-    specifier: 3.5.3
-    version: 3.5.3(@sveltejs/vite-plugin-svelte@7.3.1)(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.5)
+    specifier: 3.7.0
+    version: 3.7.0(@sveltejs/vite-plugin-svelte@7.3.1)(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.5)
   '@tanstack/svelte-query':
     specifier: 6.4.12
     version: 6.4.12(svelte@5.63.0)
@@ -37,7 +37,7 @@ dependencies:
     version: 5.63.0
   trpc-svelte-query:
     specifier: 3.0.3
-    version: 3.0.3(@sveltejs/kit@3.5.3)(@tanstack/svelte-query@6.4.12)(@trpc/client@11.37.2)(@trpc/server@11.37.2)(svelte@5.63.0)
+    version: 3.0.3(@sveltejs/kit@3.7.0)(@tanstack/svelte-query@6.4.12)(@trpc/client@11.37.2)(@trpc/server@11.37.2)(svelte@5.63.0)
   zod:
     specifier: 4.6.7
     version: 4.6.7
@@ -48,7 +48,7 @@ devDependencies:
     version: 5.20261217.1
   '@sveltejs/adapter-cloudflare':
     specifier: 10.1.0
-    version: 10.1.0(@sveltejs/kit@3.5.3)(@types/node@25.3.0)(vite@8.4.5)
+    version: 10.1.0(@sveltejs/kit@3.7.0)(@types/node@25.3.0)(vite@8.4.5)
   '@typescript-eslint/eslint-plugin':
     specifier: 8.77.0
     version: 8.77.0(@typescript-eslint/parser@8.77.0)(eslint@10.17.0)(typescript@7.1.2)
@@ -1371,7 +1371,7 @@ packages:
     dependencies:
       acorn: 8.18.0
 
-  /@sveltejs/adapter-cloudflare@10.1.0(@sveltejs/kit@3.5.3)(@types/node@25.3.0)(vite@8.4.5):
+  /@sveltejs/adapter-cloudflare@10.1.0(@sveltejs/kit@3.7.0)(@types/node@25.3.0)(vite@8.4.5):
     resolution: {integrity: sha512-qm/O6QcdGylEIsLZ/+knQRyJJxakcTkTvOvmb1zwV5j+exc9IFaF4m3CZypSFfdNyA1TR9hJ3wdSmHEVUf/A3A==}
     peerDependencies:
       '@sveltejs/kit': ^3.4.0
@@ -1380,7 +1380,7 @@ packages:
       '@cloudflare/config': 1.0.0
       '@cloudflare/vite-plugin': 2.0.1(@types/node@25.3.0)(vite@8.4.5)
       '@rolldown/pluginutils': 1.0.1
-      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.1)(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.5)
+      '@sveltejs/kit': 3.7.0(@sveltejs/vite-plugin-svelte@7.3.1)(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.5)
       magic-string: 1.4.2
       wrangler: 4.172.1(@types/node@25.3.0)
     transitivePeerDependencies:
@@ -1394,8 +1394,8 @@ packages:
       - workerd
     dev: true
 
-  /@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.1)(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.5):
-    resolution: {integrity: sha512-87dwvu2YMLSnrlwycC0m1wvWYVzeToRJMQ0w7KUWslGYHIS7MD/B/hRirbh5W2BshyAwT0OO3ul3F9QgDQED3Q==}
+  /@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.3.1)(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.5):
+    resolution: {integrity: sha512-b7RdZz/kVnJNUv1RmX1T1hCaiz9nZ0COPhIHmWS7RFTWhRJ0fV9QnqRU3pv+F65bO6fOhE8IRoBE0/8TazMdAg==}
     engines: {node: '>=22.17'}
     hasBin: true
     peerDependencies:
@@ -4219,7 +4219,7 @@ packages:
     resolution: {integrity: sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw==}
     dev: true
 
-  /trpc-svelte-query@3.0.3(@sveltejs/kit@3.5.3)(@tanstack/svelte-query@6.4.12)(@trpc/client@11.37.2)(@trpc/server@11.37.2)(svelte@5.63.0):
+  /trpc-svelte-query@3.0.3(@sveltejs/kit@3.7.0)(@tanstack/svelte-query@6.4.12)(@trpc/client@11.37.2)(@trpc/server@11.37.2)(svelte@5.63.0):
     resolution: {integrity: sha512-A6qu1f58LMi7wqn+bb0DVuE6qAKhMBgquvpG3kFa88rkFeh6dYdexXZcRsoiKqeX+yJnbxrhb/tzI0xVyn9dUg==}
     peerDependencies:
       '@sveltejs/kit': '>=2.20.0 <3'
@@ -4228,7 +4228,7 @@ packages:
       '@trpc/server': ^11.0.0
       svelte: '>=5 <6'
     dependencies:
-      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.1)(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.5)
+      '@sveltejs/kit': 3.7.0(@sveltejs/vite-plugin-svelte@7.3.1)(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.5)
       '@tanstack/svelte-query': 6.4.12(svelte@5.63.0)
       '@trpc/client': 11.37.2(@trpc/server@11.37.2)(typescript@7.1.2)
       '@trpc/server': 11.37.2(typescript@7.1.2)
